@@ -20,9 +20,8 @@ description: 在 Windows 上以真实 UI 操作完成并提交高校虚拟仿真
 
 ## 0. 零上下文入口（先读这个）
 
-- **唯一入口**：`<workspace>/START_HERE.md`（5 分钟原理 → Phase 0–7 一次通过 → 实测锚点 → 卡点决策树 → 验收清单）。
+- **零上下文入口**：仓库内 [docs/FRAMEWORK.md](../../docs/FRAMEWORK.md)（原理 → 分层流程 → 实测锚点 → 卡点决策树 → 验收清单）。
 - 本轮数据/审计：`<workspace>/data/round_2026-11-18/`（`round_summary.md/json`、`fill_values.json`、两次提交审计、截图）。
-- 自检：`python -I <workspace>/tools/verify_archive.py`（应 47/47 PASS）。
 - **不要复用上一会话的数值/锚点**；先跑 Phase 0/2 核对布局与真值。红线：真实 UI/官方提交；不注入/不写内存/不改 bin/不重放/不改分。
 
 ## 0.1 最快路径（2026-11-18 四轮迭代后）

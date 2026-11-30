@@ -214,7 +214,7 @@
 - `receipt.py`：提交+读 `tbMessage`+1:1 裁剪+按 UIA 矩形点确定+校验关闭；不用手工截图找按钮。
 - 截图前先建目录（`mkdir -p shots`）；`receipt.py`/`run_all.py` 已内置 mkdir。
 - 第三方录制器（按键精灵/Pulover/AHK）**不作为核心**：坐标脆弱、不可版本化；选型与度量见
-  `docs/TOOLING_EVALUATION.md`。
+  [docs/FRAMEWORK.md](../../../docs/FRAMEWORK.md) §1 与 [tools/framework/docs/same-platform-tools.md](../../framework/docs/same-platform-tools.md)。
 
 ### 一键启动与数据导出（2026-11-18 四轮）
 - 一键入口：`启动实验.cmd`（ASCII 包装）→ `tools/launcher.ps1`（UTF-8 BOM，控制台 UTF-8）。

@@ -5,13 +5,13 @@
 **定位**：固定操作流程由程序执行；UIA 只读状态做反馈；图形刻度/异常由 agent 兜底。
 **不是**：协议重放、改分、注入、内存写入工具。
 
-> 零上下文入口：`../START_HERE.md`；自检：`python -I ../tools/verify_archive.py`（应 47/47 PASS）。
+> 零上下文入口：本文即框架全貌；仓库总览见 [README.md](../README.md)，引擎目录见 [tools/framework/README.md](../tools/framework/README.md)。
 
 ---
 
 ## 1. GitHub 调研结论（先避免重复造轮子）
 
-> 详细拆解见 [docs/same-platform-tools.md](docs/same-platform-tools.md)：每个工具支持哪些实验、怎么实现、我们借鉴/拒绝什么。
+> 详细拆解见 [tools/framework/docs/same-platform-tools.md](../tools/framework/docs/same-platform-tools.md)：每个工具支持哪些实验、怎么实现、我们借鉴/拒绝什么。
 
 | 项目 | 结论 | 是否采用 |
 |---|---|---|
