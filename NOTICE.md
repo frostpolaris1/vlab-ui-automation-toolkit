@@ -1,3 +1,2 @@
-This is a learning/research copy. The virtual-lab client, its instrument
-DLLs, exam configuration, decryption keys, and decompiled sources are NOT part
-of this repository and remain the property of their respective owners.
+本仓库为学习/研究留存副本。虚拟仿真实验客户端、其仪器 DLL、考卷配置、
+解密密钥与反编译源码不在本仓库中，其权利归各自所有者。

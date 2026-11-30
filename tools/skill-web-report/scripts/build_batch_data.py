@@ -1,17 +1,17 @@
 # -*- coding: utf-8 -*-
-"""Build per-account report fill data for the 误差配套 web report.
+"""为《误差配套》网页报告生成每个账号的填表数据。
 
-Usage:
+用法：
   py -3 -I tools/skill-web-report/scripts/build_batch_data.py \
-      --root <workspace> --map <local accounts.json> --out <tmp/report_data.json>
+      --root <workspace> --map <本地 accounts.json> --out <tmp/report_data.json>
 
-accounts.json (keep it OUTSIDE the repo; contains personal data):
-  [{"name":"<NAME>","id":"26X<STUDENT_ID>","round":"round_<...>"}, ...]
-  "round" is a directory under <workspace>/data; use the latest submitted round.
-  Set "round": null if the account has no experiment data.
+accounts.json（放在仓库外；含个人信息）：
+  [{"name":"<姓名>","id":"26X<学号>","round":"round_<...>"}, ...]
+  "round" 是 <workspace>/data 下的目录；使用最新已提交的一轮。
+  如果账号没有实验数据，设 "round": null。
 
-Output entries: {name, id, round, data:{tables,singles,pairs,meta}}
-`data` is passed to window.__vlabFill(DATA) in the report page.
+输出项：{name, id, round, data:{tables,singles,pairs,meta}}
+`data` 传给报告页面的 window.__vlabFill(DATA)。
 """
 import argparse
 import json

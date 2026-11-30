@@ -1,4 +1,4 @@
-# VLab Automation Framework
+# VLab 自动化框架
 
 轻量、可复用、合规的 USTCORi WebLab 虚拟仿真实验自动化框架。
 
