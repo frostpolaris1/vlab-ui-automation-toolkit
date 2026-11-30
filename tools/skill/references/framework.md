@@ -1,4 +1,4 @@
-# VLab Automation Framework（固定流程 + UIA + agent 兜底）
+# VLab 自动化框架（固定流程 + UIA + agent 兜底）
 
 位置：项目 `vlab_framework/`（本机 `%USERPROFILE%\Documents\Qoder\2026-11-17\c40897b8\vlab_ywcj_2026-11-17\vlab_framework`）。
 
